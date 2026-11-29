@@ -1,0 +1,8 @@
+The version of his I found at he web, and only via the Wayback Machine
+because the link at
+  https://softwarepreservation.computerhistory.org/prolog/
+to
+  https://apps.dtic.mil/docs/citations/ADA158011
+was broken, seems to be a different version than mine, so I figured
+both should be online.
+ --Kent Pitman 29-Nov-2026
