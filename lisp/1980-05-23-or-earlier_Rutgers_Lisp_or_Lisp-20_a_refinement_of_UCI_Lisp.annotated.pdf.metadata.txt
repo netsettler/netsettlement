@@ -1,0 +1,18 @@
+I don't know why I had a copy of this file. The cover page says I
+didn't print it, HAL did. That's Hal Abelson. I don't think it was for
+a class, though. Maybe he printed it and gave me the copy when he was
+done, or maybe he asked me to mark it up for some reason. I'm sorry,
+but I just don't remember.
+
+I think there are Lisp-20 manuals on the web, but I'm not sure if they
+are the same date. The 1980-05-23 date is the date this copy was
+printed, and this is almost surely not the master.  I/we probably got
+it as soft copy via FTP from somewhere on an earlier date.
+
+I do know that there is a lot of annotation and it's definitely by me,
+and kind of critical as if it were important to someone to get
+actionable feedback, but I saw lots of documents like this go by, and
+I'm sure this review was a one-off thing, not part of some ongoing
+project I was working on. I really don't know anything about this
+dialect beyond what's printed here and my remarks that I wrote then.
+ --Kent Pitman 3-Dec-2026
