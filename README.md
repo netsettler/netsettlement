@@ -1,5 +1,5 @@
 ![Scanning in progress](PublicArtifacts/Scanning-In-Progress.transparent.300x268.png)  
-**This is active WORK IN PROGRESS (as of 17 Oct 2026).**
+**This is active WORK IN PROGRESS (as of 3 Dec 2026).**
 
 # netsettlement
 

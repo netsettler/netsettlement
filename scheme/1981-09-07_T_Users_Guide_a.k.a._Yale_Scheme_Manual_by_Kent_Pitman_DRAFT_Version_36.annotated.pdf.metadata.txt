@@ -1,0 +1,107 @@
+What follows are my notes on the T User's Guide (a.k.a. Yale Scheme
+Manual), "TMan", as of Sept 7, 1981, at the end of the summer I was
+there.
+
+See associated photo:
+
+1981-09-07_T_Users_Guide_a.k.a._Yale_Scheme_Manual_by_Kent_Pitman_DRAFT_Version_36.annotated.pdf.photo.1c.2026-12-03.jpg
+
+As you can hopefully see in the photo, this "manual" was printed on
+fanfold paper, but I broke it into individual sheets to scan
+it. Fortunately, it had clean breaks at the edges of the page so I
+didn't have to do any overlaps in the scan.
+
+This document was our working copy, so it has hand annotations of a
+few people, I think not all by the same person.  But it's a
+mostly-clean copy and legible, so I'm happy it survived.
+
+For a complete history of the T language, to put this in context, see
+the account by Olin Shivers hosted at Paul Graham's web site:
+
+https://www.paulgraham.com/thist.html
+
+That will help you locate me in time but won't give you the details of
+how the summer played out from my perspective. Here's a bit more of how
+it seemed from my point of view, which was just a blip on the longer
+history of T.
+  --Kent Pitman 3-Dec-2026
+
+--A Brief Kent's-Eye View of T's Initial Prototyping--
+
+Jonathan Rees and I got to know each other working at the Lab for
+Computer Science at MIT. His office was one or two doors down from
+mine at the 8th floor of building NE43, where I was working for the
+Macsyma group.
+
+Jonathan Rees later invited me for the summer of 1981, right after I
+graduated from MIT, to join him at the Yale Computer Science
+Department to collaborate on the initial prototyping of the T (Yale
+Scheme) language.
+
+As I recall, when they took me out to lunch as a sort of interview, I
+gradually became aware that everyone involved in the project had a
+first name that was some variant of "John". Jonathan Rees (JAR), John
+Ellis (JRE), John O'Donnell, and I think one or two more. I wasn't
+sure if that was going to make names easier or harder to work with,
+but it was kind of them to consider including me in their project
+given what a name clash I obviously was.
+
+I was just to be there during the summer, and Jonathan kindly let me
+live in his living room so I didn't have to fuss getting an apartment
+locally in New Haven, given that I already had an apartment back in
+Cambridge, MA that I didn't want to give up. I returned to my
+apartment at least once a week just to make sure all was well, taking
+the train back and forth.
+
+So we had meetings every week ("Tuesday meetings") to reconsider every
+aspect of Scheme/Lisp to decide what we liked and didn't. We were
+starting fresh, and it was a real opportunity. There is a hardcopy
+record of those meetings. I think Jonathan Rees has possession of it.
+
+Jonathan asked me to try to reduce everything to uses of LAMBDA,
+figuring he could focus on optimizing function calls and everything
+else would follow from that. Scheme is very function-centric, whereas
+Lisp is very name-centric.
+
+As an example, I remember one day we were trying to figure out how to
+make the object system more Scheme-like, since we'd begun with
+metaphors like what things like the Lisp Machine system used, and we
+decided we should just remove all the quotes on symbols in the system
+and see if it still worked. That was just a joking way we expressed
+it, but it was close.  Because Jonathan wanted not to do
+  (send x 'message 1 2 3)
+but instead:
+  (send x message 1 2 3)
+And so it was just a matter of figuring out what that object was.
+We also wanted, actually, to write
+  (message 1 2 3)
+and to have message be the function that sent the message object, so
+
+I proposed having the message object that was sent actually BE the
+function sending it. That would mean that if you re-bound the function
+to another name, it would still be consistently available both as the
+message name and the message object.  So we defined message senders as
+functions that closed over themselves and that sent that function as
+the message. This meant a single re-binding in a single-namespace
+system allowed the new name to be consistently used for sending and
+receiving messages, and that it didn't have to be coordinated with the
+name used in another module of the code.  If you could get the message
+at all, that was all that mattered.
+
+My recollection (which might differ from Jonathan's) is that our
+approximate division of labor was that I would design a language and
+assume there was a compiler; Jonathan wanted to write a compiler and
+assume there was a language for it.
+
+I also wrote a simulated implementation that ran interpreted on the
+PDP-10 for us to try out ideas. Jonathan's compiler was intended to be
+the surviving item that would then be ported elsewhere. 
+
+As I understood the arrangement, the Yale CS department needed
+computers for students. If they had to buy a machine that came with
+the kind of software they wanted, it was going to be more expensive
+and less flexible than if they bought other machines that were
+cheaper but needed a language created for it. I found that a
+fascinating trade-off at the administration level, showing real creativity
+on the part of whoever thought of it, which I think was 
+John O'Donnell and/or Roger Schank.
