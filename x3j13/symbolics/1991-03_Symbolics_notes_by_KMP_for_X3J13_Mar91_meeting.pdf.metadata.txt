@@ -1,0 +1,17 @@
+##################################################
+####    This is NOT a committee document.     ####
+#### See the README.md for important context. ####
+##################################################
+
+There are two parts to this 169-page document:
+
+ * Meeting Notes (pages 1-9, no page numbers)
+ * Positions (pages 10-169, but numbered 1-160)
+
+The second part is the contents of:
+  S:>KMP>lisp>x3j13>notes>positions.text.558
+This is a file on the Stony-Brook.SCRC.Symbolics.COM file server
+that Moon and I used to coherently coordinate our representation
+of Symbolics positions to X3J13.
+
+ --Kent Pitman 4-Dec-2026
