@@ -1,0 +1,6 @@
+Chris Stacy was not a Symbolics employee, but rather a friend and
+heavy user of Symbolics Genera, and had a good position to offer early
+feedback since nothing that this document covers was intended to be a
+secret; just the opposite, it was intended to make more clear what was
+being already sold.
+ --Kent Pitman 6-Dec-2026

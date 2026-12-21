@@ -1,0 +1,38 @@
+##################################################
+####    This is NOT a committee document.     ####
+#### See the README.md for important context. ####
+##################################################
+
+I did not attend the Jan89 meeting in Kauai, Hawaii. 
+
+Symbolics wanted to send me and I talked them out of it. I think they
+thought they were doing me a big favor sending me to an exotic place
+and that I would owe them favors, but really it was a lot of very long
+flights for a short meeting, and under X3J13 rules, all meetings
+outside the connected 48 US states require re-validation of all votes
+later and don't count against you for not attending. They asked "are
+you sure it's OK for you to not go?" and I assured them "yes".
+
+In fact, I think the people who went had a fun time, not that I
+regretted staying home. I heard they planned meetings for morning and
+evening, with an afternoon to be out in the sun. That was fairly
+clever.
+
+Moon went to that meeting, and I think this document is where I began
+the practice of having something available so that he knew my opinion
+on things and I knew his. Just a chance event. But it and its later
+versions comprise a useful historical record.
+
+This 70 page document contains:
+
+ * A cover sheet (1 page)
+ * A scan of a note I'd attached with some hand-scrawled notes (1 page)
+ * Positions (pages 3-70, but numbered 1-68)
+
+The second part is the contents of:
+  S:>KMP>cl>cleanup>active>positions.text.322
+This is a file on the Stony-Brook.SCRC.Symbolics.COM file server
+that Moon and I used to coherently coordinate our representation
+of Symbolics positions to X3J13.
+
+ --Kent Pitman 20-Dec-2026

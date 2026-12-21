@@ -1,0 +1,21 @@
+##################################################
+####    This is NOT a committee document.     ####
+#### See the README.md for important context. ####
+##################################################
+
+This 90 page document is the contents of:
+  S:>KMP>cl>cleanup>active>positions.text.407
+This is a file on the Stony-Brook.SCRC.Symbolics.COM file server
+that Moon and I used to coherently coordinate our representation
+of Symbolics positions to X3J13.
+
+It reflects changes since the January meeting in Hawaii.
+
+Note, too, that because of the voting rules for X3 subcommittees, the
+Hawaii meeting allowed progress to occur, but the work had to be
+reconfirmed within the contiguous United states (sometimes called the
+"lower 48"), and failing to attend the Hawaii meeting did not count
+against eligibility for voting (which required recent attendance at
+meetings).
+
+ --Kent Pitman 20-Dec-2026
